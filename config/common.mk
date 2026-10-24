@@ -54,9 +54,9 @@ PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.feature.osmigration=true
 
 ifeq ($(PRODUCT_CHARACTERISTICS),tablet)
-PRODUCT_PRODUCT_PROPERTIES += ro.setupwizard.rotation_locked=false
+TARGET_PRODUCT_PROP += vendor/pixel-style/properties/tablet.prop
 else
-PRODUCT_PRODUCT_PROPERTIES += ro.setupwizard.rotation_locked=true
+TARGET_PRODUCT_PROP += vendor/pixel-style/properties/phone.prop
 endif
 
 # Android Device Policy
