@@ -43,8 +43,6 @@ PRODUCT_PACKAGES += \
     PixelContactsProvider \
     PixelDeviceDiagnostics \
     PixelDocumentsUIGoogleOverlay \
-    PixelLauncherNoGestureHintOverlay \
-    PixelLauncherOverlayCustom \
     PixelSettingsProvider \
     PixelSetupWizardOverlayExpressive \
     PixelTeleService \
